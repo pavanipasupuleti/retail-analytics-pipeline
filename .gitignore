@@ -1,0 +1,15 @@
+.venv/
+data/*
+!data/MART_DAILY_SALES.csv
+!data/MART_DELIVERY_BY_STATE.csv
+!data/MART_CATEGORY_SALES.csv
+!data/ORDER_MONEY.csv
+*.p8
+*.pub
+profiles.yml
+.env
+.streamlit/secrets.toml
+retail_dbt/target/
+retail_dbt/logs/
+logs/
+.DS_Store
